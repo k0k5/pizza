@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Zen+Tokyo+Zoo&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Zen+Kurenaido&family=Zen+Tokyo+Zoo&display=swap');
+
+
+body{
+    background: #872325;
+    width: 100vw;
+    height: auto;
+    margin: 0;
+    padding: 0;
+}
+
+.header{
+    font-family: "Zen Kurenaido";
+    display: flex;
+    color: #E3262C;
+    background: linear-gradient(to left, #1E0D1F, #1E0D1F80, #1E0D1F);
+    height: 107px;
+}
+.logo{
+    display: flex; margin: auto;
+    margin-left: 53px;
+    gap: 15px;
+    margin-right: 0;
+}
+
+.logoImg{
+    height: 48px;
+    width: 48px;
+}
+
+.name{
+    font-size: 40px;
+   
+}
+.inf{
+    display: flex;
+    margin: auto;
+    font-size: 32px;
+}
+
+.but{
+    width: 226px;
+    height: 54px;
+    margin: auto;
+    margin-left: 0;
+    margin-right: 71px;
+    border: #199688;
+    border-style: solid;
+    border-width: 3px;
+    border-radius: 20px;
+    background: none;
+    padding: 0;
+}
+
+.popularPizza{
+    background: radial-gradient(circle at center, #872325, #200E1F);;
+    height: 646px;
+    width: calc(100vw - 70px - 19*2px);
+    margin: auto;
+    margin-top: 35px;
+    border-radius: 27px;
+    padding: 19px;
+    padding-bottom: 0;
+    display: flex;
+    margin-bottom: 53px;
+}
+
+.startWind{
+    flex-direction: column;
+    display: flex;
+    
+}
+
+.text{
+     font-family: "Zen Tokyo Zoo";
+    font-size: 64px;
+}
+
+.pm{
+    margin-top: auto;
+    display: flex;
+    gap: 175px;
+    
+}
+
+.pizzasMain{
+    height: 497px;
+    width: 203px;
+    background: #1F0C1F;
+    border-radius:182px 0 0 0 ;
+    border-style:solid;
+    border-color: white;
+    border-width: 2px;
+    border-bottom: none;
+    display: flex;
+    flex-direction: column;
+    /* margin-bottom: 17px; */
+}
+
+.pizzaImg{
+    /* height: 220px; */
+    width: 100%;
+    /* background: #BE5858; */
+    border-radius: 1000px;
+    margin:auto;
+    margin-bottom: 0;
+    /* border-style:double; */
+    /* position: absolute; */
+    z-index: 1;
+    height: 195px;
+}
+
+.border{
+    position: absolute;
+    z-index: 2;
+    /* height: 229px; */
+    width: 100%;
+    
+    /* margin: 50px; */
+}
+
+.imgCard{
+    /* height: 229px; */
+    width: 100%;
+    margin: 50px;
+    position: relative;
+    margin-bottom: 0;
+    
+}
+
+.butPopular{
+    margin: auto;
+    margin-bottom: 17px;
+    width: 147px;
+    height: 41px;
+    border-radius: 243px;
+    background: #199686;
+    border: none;
+}
+
+.textAtCard{
+    font-family: "Zen Kurenaido";
+    color: #FFFFFF;
+    margin: 17px;
+    
+}
+
+.structure{
+    margin: 9px;
+    font-size: 16px;
+}
+
+.pizzaName{
+    font-size: 32px;
+}
+
+.menuLine{
+    height: 51px;
+    font-size: 36px;
+}
+
+.mlEl{
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+     font-family: "Zen Tokyo Zoo";
+}
